@@ -42,6 +42,13 @@ cp .env.example .env
 ## Rodar
 
 ```bash
+
+# Ingestão normal (pula arquivos já processados)
+python scripts/ingest.py
+
+# Forçar reprocessamento de todos os CSVs
+python scripts/ingest.py --forcar
+
 # Desenvolvimento
 uvicorn main:app --reload --port 8000
 
